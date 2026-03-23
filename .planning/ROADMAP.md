@@ -76,7 +76,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation and Public Form | 0/TBD | Not started | - |
+| 1. Foundation and Public Form | 0/1 | Planned    |  |
 | 2. Aadhaar Verification and Submission | 0/TBD | Not started | - |
 | 3. Admin Dashboard and Analytics | 0/TBD | Not started | - |
 | 4. Distribution and Localization | 0/TBD | Not started | - |
