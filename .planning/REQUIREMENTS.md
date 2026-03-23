@@ -13,7 +13,7 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **VRFY-02**: User can verify identity by entering the OTP received
 - [ ] **VRFY-03**: User's name is auto-populated from Aadhaar API response after verification
 - [ ] **VRFY-04**: User is blocked from submitting if Aadhaar was already used (duplicate detection via hash)
-- [ ] **VRFY-05**: Aadhaar number is encrypted at rest using AES-256 and only last 4 digits displayed in admin
+- [x] **VRFY-05**: Aadhaar number is encrypted at rest using AES-256 and only last 4 digits displayed in admin
 
 ### Response Collection
 
@@ -25,7 +25,7 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Public Form UX
 
 - [ ] **FORM-01**: Form is mobile-responsive and works on low-end Android devices
-- [ ] **FORM-02**: Form loads in under 3 seconds on 3G networks
+- [x] **FORM-02**: Form loads in under 3 seconds on 3G networks
 - [ ] **FORM-03**: Form supports Tamil/English bilingual toggle
 - [ ] **FORM-04**: Form displays candidate branding (name, photo, colors) to feel official
 - [ ] **FORM-05**: Shared link shows professional WhatsApp Open Graph preview card
@@ -43,10 +43,10 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Security & Infrastructure
 
-- [ ] **SECR-01**: All traffic served over HTTPS
+- [x] **SECR-01**: All traffic served over HTTPS
 - [ ] **SECR-02**: Rate limiting on Aadhaar OTP endpoint (max 5 attempts per IP per minute)
 - [ ] **SECR-03**: CAPTCHA protection on the public form to prevent bot submissions
-- [ ] **SECR-04**: Aadhaar numbers stored as encrypted values with separate SHA-256 hash for dedup
+- [x] **SECR-04**: Aadhaar numbers stored as encrypted values with separate SHA-256 hash for dedup
 
 ### Distribution
 
@@ -98,13 +98,13 @@ Which phases cover which requirements. Updated during roadmap creation.
 | VRFY-02 | Phase 2 | Pending |
 | VRFY-03 | Phase 2 | Pending |
 | VRFY-04 | Phase 2 | Pending |
-| VRFY-05 | Phase 1 | Pending |
+| VRFY-05 | Phase 1 | Complete |
 | RESP-01 | Phase 2 | Pending |
 | RESP-02 | Phase 1 | Pending |
 | RESP-03 | Phase 2 | Pending |
 | RESP-04 | Phase 1 | Pending |
 | FORM-01 | Phase 1 | Pending |
-| FORM-02 | Phase 1 | Pending |
+| FORM-02 | Phase 1 | Complete |
 | FORM-03 | Phase 4 | Pending |
 | FORM-04 | Phase 1 | Pending |
 | FORM-05 | Phase 4 | Pending |
@@ -116,10 +116,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | DASH-06 | Phase 3 | Pending |
 | DASH-07 | Phase 3 | Pending |
 | DASH-08 | Phase 3 | Pending |
-| SECR-01 | Phase 1 | Pending |
+| SECR-01 | Phase 1 | Complete |
 | SECR-02 | Phase 2 | Pending |
 | SECR-03 | Phase 2 | Pending |
-| SECR-04 | Phase 1 | Pending |
+| SECR-04 | Phase 1 | Complete |
 | DIST-01 | Phase 4 | Pending |
 
 **Coverage:**
