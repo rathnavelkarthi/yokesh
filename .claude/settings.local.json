@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "WebSearch",
+      "WebFetch(domain:surepass.io)",
+      "WebFetch(domain:developer.sandbox.co.in)",
+      "WebFetch(domain:www.csm.tech)",
+      "WebFetch(domain:web.befisc.com)",
+      "Bash(echo exit: $?:*)",
+      "Skill(gsd:plan-phase)",
+      "Skill(gsd:execute-phase)"
+    ]
+  }
+}
