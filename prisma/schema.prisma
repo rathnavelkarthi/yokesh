@@ -1,0 +1,32 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Response {
+  id               String    @id @default(uuid())
+  name             String?
+  phone            String
+  area             String
+  aadhaarEncrypted String    @map("aadhaar_encrypted")
+  aadhaarHash      String    @unique @map("aadhaar_hash")
+  aadhaarMasked    String    @map("aadhaar_masked")
+  support          String?
+  verifiedName     String?   @map("verified_name")
+  verifiedAt       DateTime? @map("verified_at")
+  consentGiven     Boolean   @default(false) @map("consent_given")
+  consentTimestamp  DateTime? @map("consent_timestamp")
+  ipAddress        String?   @map("ip_address")
+  userAgent        String?   @map("user_agent")
+  createdAt        DateTime  @default(now()) @map("created_at")
+  updatedAt        DateTime  @updatedAt @map("updated_at")
+
+  @@index([support])
+  @@index([area])
+  @@index([createdAt])
+  @@map("responses")
+}
