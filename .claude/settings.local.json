@@ -9,7 +9,11 @@
       "WebFetch(domain:web.befisc.com)",
       "Bash(echo exit: $?:*)",
       "Skill(gsd:plan-phase)",
-      "Skill(gsd:execute-phase)"
+      "Skill(gsd:execute-phase)",
+      "Bash(npm run:*)",
+      "Bash(npm test:*)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)"
     ]
   }
 }

@@ -17,5 +17,29 @@ export const consentSchema = z.object({
     .refine(val => val === true, 'You must provide consent to continue'),
 });
 
+export const aadhaarSchema = z.object({
+  aadhaar: z
+    .string()
+    .length(12, 'Aadhaar number must be 12 digits')
+    .regex(/^\d{12}$/, 'Enter a valid 12-digit Aadhaar number'),
+});
+
+export const otpSchema = z.object({
+  otp: z
+    .string()
+    .length(6, 'OTP must be 6 digits')
+    .regex(/^\d{6}$/, 'Enter a valid 6-digit OTP'),
+  referenceId: z.string().min(1),
+});
+
+export const supportSchema = z.object({
+  support: z.enum(['Yes', 'No', 'Undecided'], {
+    required_error: 'Please select your response',
+  }),
+});
+
 export type PersonalDetailsInput = z.infer<typeof personalDetailsSchema>;
 export type ConsentInput = z.infer<typeof consentSchema>;
+export type AadhaarInput = z.infer<typeof aadhaarSchema>;
+export type OtpInput = z.infer<typeof otpSchema>;
+export type SupportInput = z.infer<typeof supportSchema>;

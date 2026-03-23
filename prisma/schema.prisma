@@ -1,10 +1,9 @@
 generator client {
-  provider = "prisma-client"
-  output   = "../src/generated/prisma"
+  provider = "prisma-client-js"
 }
 
 datasource db {
-  provider = "postgresql"
+  provider = "sqlite"
 }
 
 model Response {
@@ -15,6 +14,9 @@ model Response {
   aadhaarEncrypted String    @map("aadhaar_encrypted")
   aadhaarHash      String    @unique @map("aadhaar_hash")
   aadhaarMasked    String    @map("aadhaar_masked")
+  voterIdNumber    String?   @map("voter_id_number")
+  voterIdName      String?   @map("voter_id_name")
+  voterIdPhoto     String?   @map("voter_id_photo")
   support          String?
   verifiedName     String?   @map("verified_name")
   verifiedAt       DateTime? @map("verified_at")
@@ -28,5 +30,6 @@ model Response {
   @@index([support])
   @@index([area])
   @@index([createdAt])
+  @@index([voterIdNumber])
   @@map("responses")
 }
